@@ -11,7 +11,9 @@ Python Library:
   4.1 Python IDE
   http://www.runoob.com/python/python-ide.html
   http://www.runoob.com/w3cnote/best-python-ide-for-developers.html
-  4.2 
+  4.2  https://zhuanlan.zhihu.com/crossin
+4.2.1
+https://www.zhihu.com/question/20702054
 作者：Crossin
 链接：https://www.zhihu.com/question/20702054/answer/19022301
 来源：知乎
